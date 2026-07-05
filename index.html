@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EFEGE SUİT</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f2ea;
+color:#222;
+}
+
+header{
+background:#0d1b34;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+header h1{
+color:#d4af37;
+letter-spacing:4px;
+margin-bottom:10px;
+}
+
+header nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("images/dış cephe.jpeg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:55px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#d4af37;
+padding:15px 35px;
+border-radius:40px;
+color:#0d1b34;
+font-weight:bold;
+text-decoration:none;
+}
+
+section{
+padding:70px 8%;
+}
+
+section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:38px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+display:block;
+}
+
+.card div{
+padding:18px;
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.contact{
+background:#0d1b34;
+color:white;
+padding:50px;
+border-radius:20px;
+text-align:center;
+}
+
+.contact p{
+margin:10px;
+}
+
+footer{
+background:#0d1b34;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 25px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>EFEGE SUİT</h1>
+
+<nav>
+
+<a href="#">Ana Sayfa</a>
+<a href="#odalar">Odalar</a>
+<a href="#galeri">Galeri</a>
+<a href="#iletisim">İletişim</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>Kendinizi Evinizde Hissedin</h2>
+
+<p>Denize Sıfır • Özel Plaj • Doğa Manzarası</p>
+
+<a class="btn" href="tel:05465328016">
+Rezervasyon İçin Ara
+</a>
+
+</div>
+
+</section>
+
+<section id="odalar">
+
+<h2>Odalarımız</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/oda1.jpeg">
+
+<div>
+
+<h3>Standart Suit</h3>
+
+<p>King size yatak, klima, Wi-Fi ve konforlu yaşam alanı.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/oda3.jpeg">
+
+<div>
+
+<h3>Aile Suiti</h3>
+
+<p>Geniş alan, mutfak, buzdolabı ve huzurlu konaklama.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/mutfak.jpeg">
+
+<div>
+
+<h3>Özel Mutfak</h3>
+
+<p>Tam donanımlı mutfak alanı.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeri">
+
+<h2>Galeri</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/banyo.jpeg">
+</div>
+
+<div class="card">
+<img src="images/manzara.jpeg">
+</div>
+
+<div class="card">
+<img src="images/çatı suit.jpeg">
+</div>
+
+<div class="card">
+<img src="images/çatı suit (2).jpeg">
+</div>
+
+<div class="card">
+<img src="images/mutfak çatı.jpeg">
+</div>
+
+<div class="card">
+<img src="images/dış cephe.jpeg">
+</div>
+
+</div>
+
+</section>
+
+<section id="iletisim">
+
+<div class="contact">
+
+<h2>Rezervasyon ve İletişim</h2>
+
+<p>📍 Fatsa / Ordu</p>
+
+<p>📞 0546 532 8016</p>
+
+<p>📷 @efegesuit</p>
+
+<br>
+
+<a class="btn" href="https://wa.me/905465328016">
+
+WhatsApp ile Rezervasyon
+
+</a>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/905465328016">
+
+WhatsApp
+
+</a>
+
+<footer>
+
+© 2026 EFEGE SUİT
+
+</footer>
+
+</body>
+
+</html>
